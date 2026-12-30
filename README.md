@@ -1,5 +1,8 @@
 # CarbonTrace 🌱
 
+> **Research prototype — not production ready.** Sample carbon figures/offsets and mock NFT certificates; no verified emissions methodology or actual offset purchase. Demonstration only; not a production service. Original feature descriptions below are aspirations rather than verified capabilities. See [audit notes](docs/AUDIT-2026-12-30.md).
+
+
 ![React](https://img.shields.io/badge/React-18.2.0-61DAFB?style=flat-square&logo=react)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.104.1-009688?style=flat-square&logo=fastapi)
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python)
